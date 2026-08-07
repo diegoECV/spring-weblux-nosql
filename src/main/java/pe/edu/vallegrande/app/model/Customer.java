@@ -1,10 +1,8 @@
 package pe.edu.vallegrande.app.model;
 
-import lombok.Data;
 import org.springframework.data.annotation.Id;
 import org.springframework.data.mongodb.core.mapping.Document;
 
-@Data
 @Document(collection = "customer")
 public class Customer {
 
@@ -14,5 +12,21 @@ public class Customer {
     private String firstName;
     private String lastName;
     private String state;
+
+    public Customer() {}
+
+    public String getId() { return id; }
+    public void setId(String id) { this.id = id; }
     
+    public String getDni() { return dni; }
+    public void setDni(String dni) { this.dni = dni; }
+    
+    public String getFirstName() { return firstName; }
+    public void setFirstName(String firstName) { this.firstName = firstName; }
+    
+    public String getLastName() { return lastName; }
+    public void setLastName(String lastName) { this.lastName = lastName; }
+    
+    public String getState() { return state; }
+    public void setState(String state) { this.state = state; }
 }
