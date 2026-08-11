@@ -9,8 +9,11 @@ spring:
     name: spring-webflux-nosql
   data:
     mongodb:
-      database: webflux
-      uri: mongodb+srv://diego1416:diego1416@cluster0.b1goe9f.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0
+      database: database_local
+      uri: mongodb://admin:admin12345@localhost:27017/?authSource=admin
+      
+      # database: database_cloud
+      # uri: mongodb+srv://diego1416:diego1416@cluster0.b1goe9f.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0
 
 springdoc:
   api-docs:
